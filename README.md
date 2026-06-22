@@ -1,7 +1,7 @@
-# 👋 Hi, I'm Nyxvel (@Ely)
+# 👋 Hi, I'm Nyxvel (@Elyxvel)
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/your-discord-id)
-[![GitHub followers](https://img.shields.io/github/followers/Ely?style=for-the-badge&logo=github&color=181717)](https://github.com/Ely)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1331193086751277142)
+[![GitHub followers](https://img.shields.io/github/followers/Ely?style=for-the-badge&logo=github&color=181717)](https://github.com/Elyxvel)
 
 ---
 
@@ -17,8 +17,6 @@
 ### 🛠️ Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat&logo=discord&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
