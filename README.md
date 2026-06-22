@@ -7,7 +7,7 @@
 
 ### 🚀 About Me
 
-- 🤖 **Beginner bot builder** — currently learning Discord.js and TypeScript
+- 🤖 **Beginner bot builder** — currently learning Discord.js and JavaScript
 - 🌱 I'm currently exploring **Node.js** and **API integrations**
 - 🎯 2026 goal: Build and host my first production bot
 - 💬 Ask me about: Discord bots, JavaScript basics, or gaming!
