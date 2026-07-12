@@ -22,8 +22,7 @@
 
 ### 📊 GitHub Stats
 
-![Ely's GitHub stats](https://github-readme-stats.vercel.app/api?username=Elyxvel&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Elyxvel&layout=compact&theme=tokyonight)
+[![Elyxvel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Elyxvel&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)](https://github.com/Elyxvel)
 
 ---
 
