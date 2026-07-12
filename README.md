@@ -14,22 +14,31 @@
 
 ---
 
-### 🛠️ Tech Stack
+## Tech Stack
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat&logo=discord&logoColor=white)
+### Languages
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+
+### Runtime & Frameworks
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Discord.js](https://img.shields.io/badge/discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+
+### Tools
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220)
+![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+
 ---
 
-### 📊 GitHub Stats
-
-[![Elyxvel's GitHub stats](https://github-readme-stats.vercel.app/api?username=Elyxvel&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)](https://github.com/Elyxvel)
+## GitHub Stats
+![](https://github-readme-streak-stats.herokuapp.com/?user=itsfizys&theme=tokyonight)
 
 ---
 
 ### 📫 Connect With Me
 
 - Discord: `@nyxvel`
-- Email: reonixfla@gmail.com
 
 ---
 
