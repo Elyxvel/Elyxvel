@@ -32,7 +32,7 @@
 ---
 
 ## GitHub Stats
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Elyxvel&theme=tokyonight)](https://github.com/Elyxvel)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Elyxvel&count_private=true&theme=tokyonight)](https://github.com/Elyxvel)
 ---
 
 ### 📫 Connect With Me
