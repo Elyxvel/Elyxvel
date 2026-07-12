@@ -32,7 +32,7 @@
 ---
 
 ## GitHub Stats
-![](https://github-readme-streak-stats.herokuapp.com/?user=itsfizys&theme=tokyonight)
+![](https://github-readme-streak-stats.herokuapp.com/?user=Elyxvel&theme=tokyonight)
 
 ---
 
