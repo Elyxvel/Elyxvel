@@ -1,7 +1,6 @@
 # 👋 Hi, I'm Nyxvel (@Elyxvel)
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1331193086751277142)
-[![GitHub followers](https://img.shields.io/github/followers/Ely?style=for-the-badge&logo=github&color=181717)](https://github.com/Elyxvel)
+<img src="./stats.svg" width="620" alt="Contributions in the last year"/>
 
 ---
 
