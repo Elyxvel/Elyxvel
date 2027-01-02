@@ -1,7 +1,5 @@
 # 👋 Hi, I'm Nyxvel (@Elyxvel)
 
-<img src="./stats.svg" width="620" alt="Contributions in the last year"/>
-
 ---
 
 ### 🚀 About Me
