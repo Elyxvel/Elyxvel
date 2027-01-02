@@ -1,5 +1,6 @@
 # 👋 Hi, I'm Nyxvel (@Elyxvel)
 
+
 ### 🚀 About Me
 
 - 🤖 **Beginner bot builder** — currently learning Discord.js and JavaScript
@@ -7,7 +8,6 @@
 - 🎯 2026 goal: Build and host my first production bot
 - 💬 Ask me about: Discord bots, JavaScript basics, or gaming!
 
----
 
 ## Tech Stack
 
